@@ -1,0 +1,287 @@
+{
+  "periods": [
+    {
+      "id": "1840-1896",
+      "title": "La formation de la fédération canadienne (1840-1896)",
+      "documents": [1, 2, 3, 4, 5, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+    },
+    {
+      "id": "1896-1945",
+      "title": "Le Canada dans les conflits mondiaux (1896-1945)",
+      "documents": [6, 7, 8, 9, 10, 11]
+    },
+    {
+      "id": "1945-1980",
+      "title": "L'affirmation du Québec (1945-1980)",
+      "documents": [12, 13, 14, 15, 16, 17, 32, 33, 34, 35, 36, 37]
+    },
+    {
+      "id": "1980-aujourdhui",
+      "title": "Enjeux contemporains (1980-aujourd'hui)",
+      "documents": [18, 19, 20, 21]
+    }
+  ],
+  "documents": [
+    {
+      "id": 1,
+      "title": "Le développement des transports au Canada",
+      "source": "Adapté de John McCallum, Unequal Beginnings, 1980.",
+      "type": "text",
+      "content": "Dès les années 1820, le gouvernement du Bas-Canada investit dans l'aménagement de canaux, comme celui de Lachine (élargi en 1825), pour faciliter le commerce des fourrures et du bois. À partir des années 1850, c'est le chemin de fer qui devient le moteur du développement économique. Le Grand Trunk Railway relie Montréal à Toronto dès 1856. Plus tard, le chemin de fer transcontinental du Canadien Pacifique, achevé en 1885, permettra de relier l'Atlantique au Pacifique. L'automobile, quant à elle, ne se répand largement qu'au début du XXe siècle."
+    },
+    {
+      "id": 2,
+      "title": "Destination des migrants au milieu du XIXe siècle",
+      "source": "Adapté du Recensement du Canada, 1861.",
+      "type": "text",
+      "content": "Au milieu du XIXe siècle, tant les immigrants irlandais fuyant la Grande Famine que les Canadiens français quittant les campagnes surpeuplées se dirigent vers les centres urbains industriels. À Montréal, les quartiers ouvriers de Griffintown et de Sainte-Marie accueillent ces populations qui trouvent de l'emploi dans les manufactures de textile, de chaussures et dans les chantiers de construction. La vie en milieu urbain constitue un point commun majeur entre ces deux groupes migrants."
+    },
+    {
+      "id": 3,
+      "title": "Débat parlementaire sur la Loi sur les Indiens",
+      "source": "Adapté des Débats de la Chambre des communes, Ottawa, 1876.",
+      "type": "text",
+      "content": "« L'objectif de cette loi est de préparer les Sauvages à exercer les droits et devoirs de citoyens en les amenant graduellement à abandonner leurs coutumes tribales. Le système des réserves, combiné aux écoles industrielles, permettra de les civiliser et de les intégrer à la société canadienne. Il convient de les soustraire à l'influence de leurs chefs traditionnels pour les placer sous la tutelle protectrice du gouvernement fédéral. »"
+    },
+    {
+      "id": 4,
+      "title": "La Politique nationale de John A. Macdonald",
+      "source": "Adapté du discours de Sir John A. Macdonald à la Chambre des communes, 1879.",
+      "type": "text",
+      "content": "« En imposant des tarifs douaniers sur les produits manufacturés étrangers, nous protégerons nos industries naissantes tout en générant des revenus considérables pour le trésor public. Ces revenus nous permettront de financer la construction du chemin de fer transcontinental, qui reliera la Colombie-Britannique aux provinces de l'Est. Ce lien ferroviaire est essentiel pour unifier notre vaste territoire et ouvrir l'Ouest à la colonisation. Sans cette politique, le Canada risque de devenir un simple appendice économique des États-Unis. »"
+    },
+    {
+      "id": 5,
+      "title": "Deux visions, un même objectif national",
+      "source": "Adapté de textes de l'Institut canadien (1858) et de Mgr Bourget (1858).",
+      "type": "text",
+      "content": "L'Institut canadien de Montréal affirme dans son manifeste : « Nous voulons assurer l'avancement intellectuel et la prospérité de la nation canadienne-française par la diffusion des lumières et du savoir. » De son côté, Mgr Ignace Bourget déclare : « La religion catholique est le rempart de notre nation. C'est par la foi de nos pères que nous conserverons notre langue, nos institutions et notre identité face à l'assimilation. » Malgré leur opposition sur le rôle de l'Église, les deux camps partagent la volonté de préserver et de faire rayonner la nation canadienne-française."
+    },
+    {
+      "id": 6,
+      "title": "Le Canada et la guerre d'Afrique du Sud",
+      "source": "Adapté de La Presse, Montréal, 12 octobre 1899.",
+      "type": "text",
+      "content": "Le premier ministre Wilfrid Laurier a annoncé hier que le Canada enverra un contingent de volontaires en Afrique du Sud pour appuyer l'Empire britannique dans sa guerre contre les républiques boers du Transvaal et de l'État libre d'Orange. Cette décision, prise sous la pression des impérialistes canadiens-anglais, suscite la controverse. Au Québec, plusieurs voix, dont celle d'Henri Bourassa, s'élèvent contre toute participation canadienne à une guerre impériale qui ne concerne pas directement le Canada."
+    },
+    {
+      "id": 7,
+      "title": "L'immigration et l'Ouest canadien",
+      "source": "Adapté du rapport du ministère de l'Intérieur, Ottawa, 1906.",
+      "type": "text",
+      "content": "Grâce à la politique d'immigration vigoureuse menée par le ministre Clifford Sifton, la population des Prairies a connu une croissance spectaculaire. Entre 1896 et 1905, des centaines de milliers de colons en provenance d'Europe de l'Est, de Grande-Bretagne et des États-Unis se sont établis dans l'Ouest. Cette augmentation démographique a justifié la création, en 1905, de deux nouvelles provinces : l'Alberta et la Saskatchewan. Ces territoires, autrefois gérés par le gouvernement fédéral, obtiennent désormais leur propre gouvernement provincial."
+    },
+    {
+      "id": 8,
+      "title": "Provenance des investissements étrangers au Canada",
+      "source": "Adapté de Michael Bliss, Northern Enterprise, 1987.",
+      "type": "table",
+      "content": "INVESTISSEMENTS ÉTRANGERS AU CANADA (en millions de dollars)\n\n                     1900      1914      1930\nCapitaux britanniques :   1 050     2 778     2 766\nCapitaux américains :       168     1 034     4 660\n\nAlors qu'en 1900, les investissements britanniques dominaient largement l'économie canadienne, les capitaux américains les dépassent à partir des années 1920. Cette transformation reflète le déclin de l'Empire britannique et la montée en puissance économique des États-Unis."
+    },
+    {
+      "id": 9,
+      "title": "La crise de la conscription de 1917",
+      "source": "Adapté de Henri Bourassa, Le Devoir, 1917, et du Toronto Star, 1917.",
+      "type": "text",
+      "content": "Henri Bourassa écrit dans Le Devoir : « Nous ne devons pas sacrifier la jeunesse canadienne pour les querelles impériales de l'Angleterre. Le Canada est une nation d'Amérique, non un régiment colonial. Nous nous opposons à toute conscription obligatoire. »\n\nÀ l'inverse, le Toronto Star titre : « Le devoir sacré de chaque Canadien est de soutenir la Mère-Patrie. Les impérialistes demandent un engagement total et inconditionnel de tous les citoyens de l'Empire. La conscription est une nécessité militaire que personne ne devrait contester. »"
+    },
+    {
+      "id": 10,
+      "title": "Les idéologies face à la crise économique",
+      "source": "Adapté de divers programmes politiques, années 1930.",
+      "type": "text",
+      "content": "Face à la Grande Dépression, plusieurs courants idéologiques proposent des solutions :\n\n• Le communisme prône l'abolition de la propriété privée et la prise du pouvoir par la classe ouvrière pour mettre fin à l'exploitation capitaliste.\n\n• Le keynésianisme recommande une intervention massive de l'État dans l'économie, notamment par de grands travaux publics financés par le déficit budgétaire, afin de relancer l'emploi et la consommation.\n\n• Le fascisme propose un État autoritaire contrôlant l'économie et réprimant toute opposition.\n\n• Au Québec, le clérico-nationalisme préconise un retour à la terre et aux valeurs catholiques traditionnelles."
+    },
+    {
+      "id": 11,
+      "title": "L'appel aux travailleuses canadiennes",
+      "source": "Adapté d'une affiche de propagande du gouvernement fédéral, 1943.",
+      "type": "text",
+      "content": "« Canadiennes, votre pays a besoin de vous ! Nos braves soldats combattent outre-mer et nos usines manquent cruellement de main-d'œuvre. Depuis le départ des hommes pour le front, la production de munitions et d'armement a considérablement ralenti. Rejoignez les usines de guerre ! Des milliers de femmes travaillent déjà dans les manufactures de munitions, les chantiers navals et les usines d'aviation. Votre contribution est essentielle à la victoire ! » Les femmes intègrent ainsi massivement le marché du travail industriel, occupant des postes autrefois réservés aux hommes."
+    },
+    {
+      "id": 12,
+      "title": "Jalons des droits des femmes au Québec et au Canada",
+      "source": "Adapté du Conseil du statut de la femme du Québec.",
+      "type": "table",
+      "content": "CHRONOLOGIE DES DROITS DES FEMMES\n\n1918 — Obtention du droit de vote fédéral pour les Canadiennes.\n1940 — Obtention du droit de vote provincial pour les Québécoises (sous le gouvernement Godbout).\n1964 — Abolition de l'incapacité juridique de la femme mariée au Québec.\n1969 — Décriminalisation de la contraception au Canada.\n1977 — Adoption de la Charte des droits et libertés de la personne au Québec, interdisant la discrimination fondée sur le sexe."
+    },
+    {
+      "id": 13,
+      "title": "La croissance des banlieues au Québec",
+      "source": "Adapté de Paul-André Linteau, Histoire du Québec contemporain, 1989.",
+      "type": "text",
+      "content": "Après 1945, le Québec connaît une explosion démographique sans précédent : le baby-boom. Le taux de natalité atteint des sommets et la population des agglomérations urbaines croît rapidement. Cette pression démographique, combinée à la généralisation de l'automobile, entraîne un étalement urbain massif. De nouvelles banlieues résidentielles surgissent autour de Montréal et de Québec. Pour relier ces banlieues aux centres-villes, le gouvernement investit massivement dans la construction d'autoroutes et de boulevards périphériques."
+    },
+    {
+      "id": 14,
+      "title": "Le programme de la Révolution tranquille",
+      "source": "Adapté du discours de Jean Lesage, 1962.",
+      "type": "text",
+      "content": "« Il faut que le Québec devienne maître chez lui. La nationalisation de l'hydroélectricité sous Hydro-Québec permettra aux francophones de contrôler une ressource stratégique et de former une classe d'ingénieurs et de techniciens qualifiés. La création de la Caisse de dépôt et placement du Québec donnera à l'État un outil financier puissant pour soutenir le développement des entreprises québécoises. Grâce à ces mesures, les travailleurs francophones accèdent enfin à des postes de direction et de gestion qui leur étaient autrefois fermés. L'interventionnisme de l'État est la clé de notre émancipation économique. »"
+    },
+    {
+      "id": 15,
+      "title": "Du Canadien français au Québécois",
+      "source": "Adapté de Fernand Dumont, Genèse de la société québécoise, 1993.",
+      "type": "text",
+      "content": "Dans les années 1960, un glissement identitaire majeur s'opère. Les francophones du Québec cessent progressivement de se définir comme « Canadiens français » — une identité fondée sur la religion catholique, la langue et l'appartenance à une communauté dispersée à travers le Canada — pour adopter l'appellation « Québécois ». Ce néonationalisme territorial repose sur l'identification au territoire du Québec, à son État provincial et à la langue française comme marqueur principal d'identité. L'identité n'est plus religieuse et ethnique, elle est civique et territoriale."
+    },
+    {
+      "id": 16,
+      "title": "Deux commissions d'enquête majeures",
+      "source": "Adapté des décrets gouvernementaux, 1961 et 1963.",
+      "type": "text",
+      "content": "En 1961, le gouvernement du Québec (provincial) crée la Commission royale d'enquête sur l'enseignement, présidée par Mgr Alphonse-Marie Parent. Son mandat est d'étudier l'organisation et le financement de l'éducation au Québec. Ses recommandations mèneront à la création du ministère de l'Éducation en 1964.\n\nEn 1963, le gouvernement fédéral d'Ottawa met sur pied la Commission royale d'enquête sur le bilinguisme et le biculturalisme, présidée par André Laurendeau et Davidson Dunton. Elle étudie les relations entre les « deux peuples fondateurs » et recommandera l'adoption de la Loi sur les langues officielles (1969)."
+    },
+    {
+      "id": 17,
+      "title": "L'exploitation du fer sur la Côte-Nord",
+      "source": "Adapté du rapport de l'Iron Ore Company of Canada, 1954.",
+      "type": "text",
+      "content": "Depuis le début des années 1950, d'importants gisements de minerai de fer sont exploités dans la région de la Côte-Nord du Québec. La ville minière de Schefferville, fondée en 1954 au cœur du Nouveau-Québec, constitue le principal centre d'extraction. Le minerai est acheminé par chemin de fer jusqu'au port de Sept-Îles, d'où il est expédié vers les aciéries américaines. Ces opérations sont menées principalement par des compagnies minières américaines, avec l'accord du gouvernement Duplessis qui leur accorde des conditions très avantageuses."
+    },
+    {
+      "id": 18,
+      "title": "La crise d'Oka",
+      "source": "Adapté de La Presse canadienne, 11 juillet 1990.",
+      "type": "text",
+      "content": "Un affrontement armé a éclaté ce matin à Oka, près de Montréal, entre la Sûreté du Québec et des Mohawks de Kanesatake qui bloquaient une route pour empêcher l'agrandissement d'un terrain de golf sur un territoire qu'ils considèrent comme un ancien cimetière et un bois sacré. Le caporal Marcel Lemay a été tué lors de l'assaut policier. Les Warriors mohawks maintiennent leurs barricades. Le conflit, qui dure depuis mars 1990, met en lumière les revendications territoriales non résolues des Premières Nations. L'armée canadienne sera éventuellement déployée et le siège durera 78 jours."
+    },
+    {
+      "id": 19,
+      "title": "Évolution de l'immigration au Québec",
+      "source": "Adapté de Statistique Canada et du ministère de l'Immigration du Québec.",
+      "type": "table",
+      "content": "PRINCIPAUX PAYS D'ORIGINE DES IMMIGRANTS AU QUÉBEC\n\nAvant 1971 : Italie, Grande-Bretagne, Grèce, Portugal, France.\n(Immigration majoritairement européenne)\n\nAprès 1980 : Haïti, Liban, Viêt Nam, Maroc, Chine, Algérie, Philippines.\n(Immigration diversifiée, provenant de tous les continents)\n\nCe changement reflète l'abolition des critères discriminatoires de sélection fondés sur l'origine ethnique et l'ouverture à une immigration non européenne."
+    },
+    {
+      "id": 20,
+      "title": "La question constitutionnelle au Canada",
+      "source": "Adapté de l'Encyclopédie canadienne.",
+      "type": "text",
+      "content": "Le 20 mai 1980, le gouvernement de René Lévesque tient un premier référendum sur la souveraineté-association. Le « Non » l'emporte avec 59,6 % des voix. En 1987, l'Accord du lac Meech, négocié par le premier ministre Brian Mulroney, tente de réintégrer le Québec dans la Constitution en le reconnaissant comme « société distincte ». L'accord échoue en 1990. Finalement, le 30 octobre 1995, un deuxième référendum sur la souveraineté du Québec se solde par une victoire très serrée du « Non » (50,58 % contre 49,42 %)."
+    },
+    {
+      "id": 21,
+      "title": "Les compressions budgétaires des années 1990",
+      "source": "Adapté du rapport du Vérificateur général du Québec, 1999.",
+      "type": "text",
+      "content": "Pour atteindre l'objectif du « déficit zéro », le gouvernement du Québec a procédé à d'importantes compressions dans le secteur de la santé et des services sociaux au cours des années 1990. Plusieurs hôpitaux ont été fusionnés ou fermés, des milliers de postes d'infirmières et de médecins ont été supprimés par des programmes de mises à la retraite anticipée, et les listes d'attente pour les chirurgies se sont considérablement allongées. Ces mesures d'austérité, bien qu'elles aient permis de rétablir l'équilibre budgétaire, ont eu un impact durable sur l'accessibilité et la qualité des soins de santé."
+    },
+
+    {
+      "id": 22,
+      "title": "Un projet d'union pour l'Amérique du Nord britannique",
+      "source": "Adapté des résolutions de la Conférence de Québec, octobre 1864.",
+      "type": "text",
+      "content": "Les délégués réunis à Québec ont adopté 72 résolutions établissant les bases d'une union fédérale des colonies britanniques d'Amérique du Nord. Ce projet de Confédération prévoit un partage des pouvoirs entre un gouvernement central et des gouvernements provinciaux, la construction d'un chemin de fer intercolonial et la mise en commun des ressources pour assurer la défense du territoire contre la menace américaine."
+    },
+    {
+      "id": 23,
+      "title": "L'impasse politique dans la Province du Canada",
+      "source": "Adapté de J.M.S. Careless, The Union of the Canadas, 1967.",
+      "type": "text",
+      "content": "Depuis les années 1850, la Province du Canada est paralysée par une instabilité ministérielle chronique. Le système de la double majorité — qui exige qu'un gouvernement obtienne l'appui de la majorité des députés du Canada-Est ET du Canada-Ouest — rend toute gouvernance efficace pratiquement impossible. Entre 1854 et 1864, pas moins de dix gouvernements se succèdent sans parvenir à régler les grandes questions de l'heure. Cette impasse politique pousse les dirigeants à chercher une solution dans un nouveau cadre constitutionnel."
+    },
+    {
+      "id": 24,
+      "title": "George-Étienne Cartier et le projet fédéral",
+      "source": "Adapté du discours de George-Étienne Cartier, Assemblée législative, 1865.",
+      "type": "text",
+      "content": "« La Confédération est la seule voie possible pour assurer la survie du Canada français. En créant une province du Québec dotée de ses propres compétences en matière de droit civil, d'éducation et de langue, nous protégerons notre identité nationale tout en participant à un ensemble plus vaste. Je suis convaincu que ce projet politique est dans l'intérêt de toutes les populations de l'Amérique du Nord britannique. »"
+    },
+    {
+      "id": 25,
+      "title": "La Grande Coalition de 1864",
+      "source": "Adapté du Globe de Toronto, juin 1864.",
+      "type": "text",
+      "content": "Dans un geste politique sans précédent, le réformiste George Brown a conclu une alliance avec ses adversaires conservateurs John A. Macdonald et George-Étienne Cartier. Cette Grande Coalition, formée en juin 1864, réunit des politiciens du Canada-Ouest et du Canada-Est habituellement opposés. Leur objectif commun : résoudre l'impasse constitutionnelle en proposant une union fédérale des colonies de l'Amérique du Nord britannique. Cette alliance improbable démontre l'urgence de trouver une solution au blocage politique."
+    },
+    {
+      "id": 26,
+      "title": "La Conférence de Charlottetown",
+      "source": "Adapté du rapport officiel de la conférence, septembre 1864.",
+      "type": "text",
+      "content": "En septembre 1864, des représentants de la Province du Canada se joignent aux délégués du Nouveau-Brunswick, de la Nouvelle-Écosse et de l'Île-du-Prince-Édouard réunis à Charlottetown pour discuter d'une éventuelle union des Maritimes. Les Canadiens présentent leur projet de confédération élargie et convainquent les Maritimes de poursuivre les discussions. Cette rencontre marque le point de départ officiel des négociations menant à la création du Canada."
+    },
+    {
+      "id": 27,
+      "title": "La représentation proportionnelle à la population",
+      "source": "Adapté des Débats parlementaires sur la Confédération, 1865.",
+      "type": "text",
+      "content": "L'un des enjeux centraux des négociations est la répartition des sièges à la future Chambre des communes. Les réformistes du Canada-Ouest, menés par George Brown, exigent depuis longtemps la représentation proportionnelle à la population (« Rep by Pop »). Puisque le Canada-Ouest est désormais plus peuplé que le Canada-Est, ce principe lui accorderait davantage de députés. Le compromis fédéral prévoit une Chambre basse élue selon la population et un Sénat où chaque région obtient un nombre égal de sièges."
+    },
+    {
+      "id": 28,
+      "title": "Le retrait de l'Île-du-Prince-Édouard",
+      "source": "Adapté du Colonial Herald, Charlottetown, 1866.",
+      "type": "text",
+      "content": "Malgré sa participation aux conférences de Charlottetown et de Québec, l'Île-du-Prince-Édouard a décidé de ne pas adhérer au projet de Confédération. Les délégués prince-édouardiens estiment que la petite colonie serait écrasée politiquement par les provinces plus peuplées et que les conditions financières offertes ne compensent pas suffisamment la perte d'autonomie. L'Île-du-Prince-Édouard ne rejoindra le Canada qu'en 1873, après avoir accumulé une dette considérable liée à la construction de son chemin de fer."
+    },
+    {
+      "id": 29,
+      "title": "Les Rébellions des Patriotes",
+      "source": "Adapté de Fernand Ouellet, Le Bas-Canada 1791-1840, 1976.",
+      "type": "text",
+      "content": "En 1837-1838, les Patriotes du Bas-Canada, menés par Louis-Joseph Papineau, se soulèvent contre le gouvernement colonial britannique. Ils réclament un gouvernement responsable, le contrôle des finances publiques par les élus et l'abolition du Conseil législatif non élu. Après des affrontements armés à Saint-Denis, Saint-Charles et Saint-Eustache, la rébellion est écrasée par l'armée britannique. Douze Patriotes sont pendus et des dizaines sont exilés en Australie."
+    },
+    {
+      "id": 30,
+      "title": "La guerre de 1812",
+      "source": "Adapté de l'Encyclopédie canadienne.",
+      "type": "text",
+      "content": "En juin 1812, les États-Unis déclarent la guerre à la Grande-Bretagne et envahissent le territoire canadien. Les troupes britanniques, les miliciens canadiens (anglophones et francophones) et les guerriers autochtones alliés, notamment les Shawnees de Tecumseh, repoussent les envahisseurs. La guerre se termine en 1814 par le Traité de Gand, qui rétablit les frontières d'avant-guerre. Ce conflit renforce le sentiment d'identité distincte des colonies de l'Amérique du Nord britannique."
+    },
+    {
+      "id": 31,
+      "title": "Le commerce des fourrures",
+      "source": "Adapté de Harold Innis, The Fur Trade in Canada, 1930.",
+      "type": "text",
+      "content": "Pendant plus de deux siècles, le commerce des fourrures constitue la principale activité économique de la Nouvelle-France puis du Canada. La Compagnie de la Baie d'Hudson, fondée en 1670 par une charte royale, et la Compagnie du Nord-Ouest, basée à Montréal, se livrent une concurrence féroce pour le contrôle des territoires de traite. Les coureurs des bois et les voyageurs parcourent des milliers de kilomètres en canot pour troquer des marchandises européennes contre des peaux de castor auprès des Premières Nations."
+    },
+
+    {
+      "id": 32,
+      "title": "Duplessis crée l'impôt provincial",
+      "source": "Adapté du Devoir, Montréal, février 1954.",
+      "type": "text",
+      "content": "Le premier ministre Maurice Duplessis a annoncé la création d'un impôt provincial sur le revenu des particuliers. Cette mesure vise à affirmer l'autonomie fiscale du Québec face au gouvernement fédéral d'Ottawa, qui occupe de plus en plus les champs de compétence provinciale depuis la Seconde Guerre mondiale. « Le Québec a le droit de percevoir ses propres revenus pour financer ses propres programmes, a déclaré M. Duplessis. Nous ne laisserons pas Ottawa empiéter sur nos droits constitutionnels. »"
+    },
+    {
+      "id": 33,
+      "title": "La centralisation fédérale d'après-guerre",
+      "source": "Adapté de la Commission Rowell-Sirois et des accords fiscaux, 1947.",
+      "type": "text",
+      "content": "Après la Seconde Guerre mondiale, le gouvernement fédéral d'Ottawa cherche à maintenir les pouvoirs fiscaux acquis pendant le conflit. Les programmes sociaux pancanadiens (assurance-chômage, allocations familiales) sont financés par des impôts fédéraux qui empiètent sur les compétences provinciales définies par l'AANB de 1867. Plusieurs provinces, dont le Québec de Duplessis, refusent de signer les accords fiscaux proposés par Ottawa, y voyant une menace à leur autonomie constitutionnelle."
+    },
+    {
+      "id": 34,
+      "title": "La grève de l'amiante à Asbestos",
+      "source": "Adapté de Pierre Elliott Trudeau (dir.), La grève de l'amiante, 1956.",
+      "type": "text",
+      "content": "En février 1949, environ 5 000 mineurs de la Johns-Manville à Asbestos déclenchent une grève illégale pour réclamer de meilleures conditions de travail et la reconnaissance de leur syndicat. Le gouvernement Duplessis déclare la grève illégale et envoie la police provinciale pour briser le mouvement. Des piqueteurs sont arrêtés et brutalisés. L'Église catholique, par la voix de Mgr Charbonneau, prend publiquement le parti des grévistes, en rupture avec le gouvernement. La grève dure cinq mois et marque un tournant dans les relations de travail au Québec."
+    },
+    {
+      "id": 35,
+      "title": "La législation antisyndicale de Duplessis",
+      "source": "Adapté des lois du Québec, 1937-1954.",
+      "type": "text",
+      "content": "Le gouvernement Duplessis adopte plusieurs mesures pour restreindre l'action syndicale. La « Loi du cadenas » (1937) permet de fermer tout local soupçonné de servir à la propagande communiste. En 1949, les bills 5 et 60 retirent l'accréditation syndicale à tout syndicat comptant des « communistes » parmi ses dirigeants. Ces lois servent régulièrement de prétexte pour réprimer des mouvements syndicaux légitimes. Duplessis justifie ces mesures par la nécessité de maintenir l'ordre social et de protéger le Québec contre la « menace bolchevique »."
+    },
+    {
+      "id": 36,
+      "title": "Les investisseurs étrangers et la main-d'œuvre québécoise",
+      "source": "Adapté d'un rapport de la Chambre de commerce américaine, 1952.",
+      "type": "text",
+      "content": "« La province de Québec offre des conditions exceptionnellement favorables aux investisseurs américains. Le gouvernement provincial accorde des concessions généreuses pour l'exploitation des ressources naturelles (minerai de fer, forêts, hydroélectricité) et garantit un climat de travail stable grâce à une législation qui maintient les syndicats sous contrôle. La main-d'œuvre québécoise, abondante et peu coûteuse, constitue un avantage compétitif majeur pour les entreprises qui s'implantent dans la province. »"
+    },
+    {
+      "id": 37,
+      "title": "Duplessis défend l'autonomie provinciale",
+      "source": "Adapté du discours de Maurice Duplessis, Assemblée législative, 1955.",
+      "type": "text",
+      "content": "« La province de Québec est souveraine dans ses champs de compétence. L'éducation, la santé, le droit civil et les ressources naturelles relèvent exclusivement du gouvernement provincial en vertu de la constitution de 1867. Ottawa n'a pas le droit de s'immiscer dans ces domaines par le biais de subventions conditionnelles. Si nous acceptons l'argent d'Ottawa, nous acceptons aussi ses conditions et nous perdons notre autonomie. C'est pourquoi le Québec doit percevoir ses propres impôts et administrer ses propres programmes. L'autonomie provinciale est le fondement même du pacte confédératif. »"
+    }
+  ]
+}

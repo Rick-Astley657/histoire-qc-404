@@ -1,0 +1,391 @@
+{
+  "exam": {
+    "title": "Histoire du Québec et du Canada",
+    "code": "085-404",
+    "level": "4e secondaire",
+    "session": "Simulation de pratique",
+    "duration": 180,
+    "totalPoints": 60
+  },
+  "sections": [
+    { "id": "A", "title": "Utilisation appropriée de connaissances", "totalPoints": 44 },
+    { "id": "B", "title": "Représentation cohérente d'une période", "totalPoints": 8 },
+    { "id": "C", "title": "Rigueur de l'interprétation", "totalPoints": 8 }
+  ],
+  "questions": [
+    {
+      "id": 1, "section": "A", "period": "1840-1896", "type": "chronology",
+      "operation": "Situer dans le temps", "points": 2,
+      "text": "Placez les événements politiques suivants en ordre chronologique :",
+      "items": [
+        { "key": "A", "label": "L'adoption de l'Acte de l'Amérique du Nord britannique" },
+        { "key": "B", "label": "L'obtention du gouvernement responsable par l'alliance Baldwin-Lafontaine" },
+        { "key": "C", "label": "L'entrée en vigueur de l'Acte d'Union" }
+      ],
+      "correctOrder": ["C", "B", "A"],
+      "explanation": "L'Acte d'Union entre en vigueur en 1840 (C), le gouvernement responsable est obtenu en 1848 (B), et l'AANB est adopté en 1867 (A)."
+    },
+    {
+      "id": 2, "section": "A", "period": "1840-1896", "type": "short_answer",
+      "operation": "Dégager des différences et des similitudes", "points": 2,
+      "text": "Le gouvernement fédéral adopte la Loi sur les Indiens (1876) et réprime les soulèvements métis dans l'Ouest (1885). Identifiez une similitude dans l'objectif du gouvernement envers ces deux groupes.",
+      "fields": [{ "key": "answer", "label": "Similitude identifiée", "lines": 3 }],
+      "expectedAnswer": "Dans les deux cas, le gouvernement fédéral cherche à contrôler et assimiler les populations autochtones et métisses pour les soumettre à l'autorité canadienne et ouvrir l'Ouest à la colonisation européenne.",
+      "criteria": {
+        "correct": "L'élève identifie clairement l'assimilation / le contrôle / la soumission comme objectif commun du gouvernement envers ces deux groupes.",
+        "partial": "L'élève mentionne le contrôle ou l'Ouest sans formuler clairement la similitude.",
+        "incorrect": "L'élève décrit une différence ou donne une réponse hors sujet."
+      }
+    },
+    {
+      "id": 3, "section": "A", "period": "1840-1896", "type": "short_answer",
+      "operation": "Déterminer des causes et des conséquences", "points": 2,
+      "text": "En 1846, la Grande-Bretagne abolit les Corn Laws et met fin au protectionnisme impérial envers ses colonies. Indiquez une conséquence de cette décision sur la stratégie commerciale des colonies de l'Amérique du Nord britannique.",
+      "fields": [{ "key": "answer", "label": "Conséquence sur le commerce", "lines": 3 }],
+      "expectedAnswer": "Les colonies, privées de leur marché préférentiel britannique, cherchent de nouveaux partenaires commerciaux, ce qui mène à la signature du Traité de réciprocité avec les États-Unis (1854).",
+      "criteria": {
+        "correct": "L'élève identifie la recherche de nouveaux marchés ou la signature du Traité de réciprocité.",
+        "partial": "L'élève évoque une réorientation commerciale sans nommer le traité ni les États-Unis.",
+        "incorrect": "Réponse hors sujet ou confusion avec une autre période."
+      }
+    },
+    {
+      "id": 4, "section": "A", "period": "1840-1896", "type": "multi_part",
+      "operation": "Établir des liens de causalité", "points": 3,
+      "text": "Expliquez comment la construction du chemin de fer transcontinental contribue à l'unification territoriale du Canada. Précisez :",
+      "fields": [
+        { "key": "part1", "label": "Le rôle du chemin de fer dans l'adhésion d'une province", "lines": 2 },
+        { "key": "part2", "label": "L'effet sur le peuplement du territoire", "lines": 2 },
+        { "key": "part3", "label": "L'impact sur le commerce intérieur", "lines": 2 }
+      ],
+      "expectedAnswers": {
+        "part1": "La construction du chemin de fer est la condition posée par la Colombie-Britannique pour adhérer à la Confédération en 1871.",
+        "part2": "Le chemin de fer facilite le transport des immigrants vers l'Ouest et permet la colonisation des Prairies.",
+        "part3": "Il crée un corridor commercial est-ouest qui stimule les échanges entre les provinces et réduit la dépendance envers le marché américain."
+      },
+      "criteria": {
+        "correct": "Les 3 éléments sont présents et logiquement liés.",
+        "partial": "Un ou deux éléments corrects mais le lien causal est incomplet.",
+        "incorrect": "Moins de deux éléments corrects."
+      }
+    },
+    {
+      "id": 5, "section": "A", "period": "1840-1896", "type": "short_answer",
+      "operation": "Dégager des différences et des similitudes", "points": 2,
+      "text": "Les ultramontains et les libéraux s'opposent vivement au Québec dans la seconde moitié du 19e siècle. Identifiez leur principale divergence concernant le contrôle de l'éducation.",
+      "fields": [{ "key": "answer", "label": "Divergence identifiée", "lines": 3 }],
+      "expectedAnswer": "Les ultramontains veulent que l'Église catholique contrôle entièrement le système d'éducation, tandis que les libéraux souhaitent que l'État intervienne dans l'instruction publique et réduise l'influence du clergé.",
+      "criteria": {
+        "correct": "L'élève identifie clairement l'opposition Église vs État sur le contrôle de l'éducation.",
+        "partial": "L'élève mentionne un seul point de vue sans formuler la divergence.",
+        "incorrect": "L'élève confond les positions ou donne une réponse hors sujet."
+      }
+    },
+    {
+      "id": 6, "section": "A", "period": "1896-1945", "type": "short_answer",
+      "operation": "Situer dans le temps", "points": 2,
+      "text": "Durant quelle décennie le Statut de Westminster accorde-t-il la pleine autonomie législative au Canada par rapport à la Grande-Bretagne ?",
+      "fields": [{ "key": "answer", "label": "Décennie", "lines": 1 }],
+      "expectedAnswer": "La décennie 1930 (le Statut de Westminster est adopté en 1931).",
+      "criteria": {
+        "correct": "L'élève indique la décennie 1930 ou l'année 1931.",
+        "partial": "L'élève situe l'événement vaguement dans l'entre-deux-guerres.",
+        "incorrect": "Mauvaise décennie."
+      }
+    },
+    {
+      "id": 7, "section": "A", "period": "1896-1945", "type": "short_answer",
+      "operation": "Déterminer des causes et des conséquences", "points": 2,
+      "text": "Le krach boursier de 1929 plonge le Canada dans une profonde crise économique. Indiquez une conséquence de cette crise sur le rôle de l'État dans l'économie.",
+      "fields": [{ "key": "answer", "label": "Conséquence sur le rôle de l'État", "lines": 3 }],
+      "expectedAnswer": "L'État commence à intervenir dans l'économie en finançant des travaux publics et des secours directs aux chômeurs, sous l'influence du keynésianisme. On passe d'un État non interventionniste à un État qui régule l'économie.",
+      "criteria": {
+        "correct": "L'élève identifie le passage à l'interventionnisme étatique ou mentionne les travaux publics / le keynésianisme.",
+        "partial": "L'élève évoque une aide gouvernementale sans préciser le changement de rôle de l'État.",
+        "incorrect": "Réponse hors sujet."
+      }
+    },
+    {
+      "id": 8, "section": "A", "period": "1896-1945", "type": "short_answer",
+      "operation": "Déterminer des changements et des continuités", "points": 2,
+      "text": "Identifiez un changement majeur concernant les secteurs industriels dominants entre la première phase d'industrialisation (milieu du 19e siècle) et la deuxième phase (début du 20e siècle) au Canada.",
+      "fields": [{ "key": "answer", "label": "Changement identifié", "lines": 3 }],
+      "expectedAnswer": "On passe des industries légères (textile, alimentation, chaussure, bois) aux industries lourdes (pâtes et papiers, aluminium/métallurgie, mines, hydroélectricité). La source d'énergie change aussi : du charbon/vapeur à l'hydroélectricité.",
+      "criteria": {
+        "correct": "L'élève identifie le passage de l'industrie légère à l'industrie lourde ET/OU le changement de source d'énergie.",
+        "partial": "L'élève mentionne un seul changement sans comparaison entre les deux phases.",
+        "incorrect": "Aucun changement pertinent mentionné."
+      }
+    },
+    {
+      "id": 9, "section": "A", "period": "1896-1945", "type": "multi_part",
+      "operation": "Dégager des différences et des similitudes", "points": 2,
+      "text": "Lors du plébiscite de 1942, Mackenzie King demande aux Canadiens de le libérer de sa promesse de ne pas imposer la conscription. Comparez la position des deux groupes linguistiques :",
+      "fields": [
+        { "key": "francophone", "label": "Position des Canadiens français", "lines": 2 },
+        { "key": "anglophone", "label": "Position des Canadiens anglais", "lines": 2 }
+      ],
+      "expectedAnswers": {
+        "francophone": "Les Canadiens français votent massivement « Non » (contre la libération de la promesse, donc contre la conscription).",
+        "anglophone": "Les Canadiens anglais votent massivement « Oui » (en faveur de la conscription pour soutenir l'effort de guerre)."
+      },
+      "criteria": {
+        "correct": "L'élève oppose clairement le Non francophone au Oui anglophone avec justification.",
+        "partial": "L'élève identifie les positions sans les expliquer suffisamment.",
+        "incorrect": "Positions inversées ou hors sujet."
+      }
+    },
+    {
+      "id": 10, "section": "A", "period": "1896-1945", "type": "matching",
+      "operation": "Mettre en relation des faits", "points": 2,
+      "text": "Associez chaque avancée sociale à la bonne guerre mondiale :",
+      "items": [
+        { "key": "item1", "label": "L'obtention du droit de vote fédéral pour les Canadiennes" },
+        { "key": "item2", "label": "L'obtention du droit de vote provincial pour les Québécoises (sous Adélard Godbout)" }
+      ],
+      "categories": ["Première Guerre mondiale (1914-1918)", "Seconde Guerre mondiale (1939-1945)"],
+      "correctMatches": {
+        "item1": "Première Guerre mondiale (1914-1918)",
+        "item2": "Seconde Guerre mondiale (1939-1945)"
+      },
+      "explanation": "Le droit de vote fédéral est accordé aux Canadiennes en 1918, pendant la Première Guerre mondiale. Le droit de vote provincial au Québec est accordé en 1940, pendant la Seconde Guerre mondiale."
+    },
+    {
+      "id": 11, "section": "A", "period": "1896-1945", "type": "multi_part",
+      "operation": "Déterminer des causes et des conséquences", "points": 2,
+      "text": "La politique d'immigration de Clifford Sifton au début du 20e siècle attire massivement des colons dans l'Ouest canadien. Indiquez :",
+      "fields": [
+        { "key": "cause", "label": "La cause (objectif) de cette politique d'immigration", "lines": 2 },
+        { "key": "consequence", "label": "Une conséquence culturelle sur les Prairies", "lines": 2 }
+      ],
+      "expectedAnswers": {
+        "cause": "Peupler les vastes territoires de l'Ouest pour développer l'agriculture, affirmer la souveraineté canadienne et stimuler l'économie nationale.",
+        "consequence": "Diversification culturelle des Prairies avec l'arrivée de communautés ukrainiennes, polonaises, allemandes, scandinaves, etc."
+      },
+      "criteria": {
+        "correct": "L'élève identifie le peuplement de l'Ouest ET la diversification culturelle.",
+        "partial": "Un seul élément correct.",
+        "incorrect": "Les deux éléments sont absents ou incorrects."
+      }
+    },
+    {
+      "id": 12, "section": "A", "period": "1945-1980", "type": "before_after",
+      "operation": "Situer dans le temps", "points": 2,
+      "text": "Indiquez si ces événements se déroulent AVANT ou APRÈS 1960 :",
+      "pivot": "1960",
+      "items": [
+        { "key": "A", "label": "La fondation du Parti Québécois par René Lévesque" },
+        { "key": "B", "label": "La grève des travailleurs de l'amiante à Asbestos" }
+      ],
+      "correctAnswers": { "A": "APRÈS", "B": "AVANT" },
+      "explanation": "Le PQ est fondé en 1968 (après 1960). La grève d'Asbestos a lieu en 1949 (avant 1960)."
+    },
+    {
+      "id": 13, "section": "A", "period": "1945-1980", "type": "multi_part",
+      "operation": "Déterminer des causes et des conséquences", "points": 2,
+      "text": "En 1961, le gouvernement du Québec crée la Commission Parent pour étudier le système d'éducation. Indiquez :",
+      "fields": [
+        { "key": "cause", "label": "La cause de cette commission (quel problème voulait-on régler ?)", "lines": 3 },
+        { "key": "consequence", "label": "Une conséquence majeure de ses recommandations", "lines": 3 }
+      ],
+      "expectedAnswers": {
+        "cause": "Le système d'éducation québécois, contrôlé par l'Église catholique, est jugé inadapté aux besoins d'une société moderne et industrielle (retard par rapport au reste du Canada, faible taux de scolarisation des francophones).",
+        "consequence": "Création du ministère de l'Éducation du Québec (1964) et sécularisation du système scolaire / démocratisation de l'accès à l'éducation."
+      },
+      "criteria": {
+        "correct": "L'élève identifie le problème (éducation contrôlée par l'Église/inadaptée) ET la conséquence (ministère de l'Éducation).",
+        "partial": "Un seul élément correct ou réponse vague.",
+        "incorrect": "Réponse hors sujet."
+      }
+    },
+    {
+      "id": 14, "section": "A", "period": "1945-1980", "type": "multi_part",
+      "operation": "Établir des liens de causalité", "points": 3,
+      "text": "Expliquez comment les inquiétudes linguistiques des années 1960-1970 mènent à l'adoption de législations sur la langue au Québec. Précisez :",
+      "fields": [
+        { "key": "part1", "label": "Le problème démographique constaté", "lines": 2 },
+        { "key": "part2", "label": "Un événement déclencheur lié à la langue d'enseignement", "lines": 2 },
+        { "key": "part3", "label": "La législation linguistique adoptée en réponse", "lines": 2 }
+      ],
+      "expectedAnswers": {
+        "part1": "La baisse du taux de natalité des francophones et la tendance des immigrants à choisir l'anglais menacent le poids démographique du français au Québec.",
+        "part2": "La crise de Saint-Léonard (1968) : des parents italophones exigent l'école anglaise pour leurs enfants, provoquant un conflit communautaire.",
+        "part3": "L'adoption de la Charte de la langue française (Loi 101, 1977) qui fait du français la seule langue officielle du Québec et impose le français comme langue d'enseignement."
+      },
+      "criteria": {
+        "correct": "Les 3 éléments sont présents et logiquement liés.",
+        "partial": "Un ou deux éléments corrects.",
+        "incorrect": "Moins de deux éléments corrects."
+      }
+    },
+    {
+      "id": 15, "section": "A", "period": "1945-1980", "type": "short_answer",
+      "operation": "Déterminer des changements et des continuités", "points": 2,
+      "text": "Indiquez un changement majeur concernant le rôle de l'Église catholique dans la société québécoise entre l'époque de Duplessis (années 1950) et la Révolution tranquille (années 1960).",
+      "fields": [{ "key": "answer", "label": "Changement identifié", "lines": 3 }],
+      "expectedAnswer": "Sous Duplessis, l'Église contrôle l'éducation, la santé et les services sociaux. Avec la Révolution tranquille, l'État québécois prend en charge ces domaines (création du ministère de l'Éducation, réseau hospitalier public). L'Église perd son influence dominante sur la société.",
+      "criteria": {
+        "correct": "L'élève identifie le transfert de pouvoir de l'Église vers l'État dans les domaines sociaux.",
+        "partial": "L'élève mentionne un déclin de l'Église sans préciser le rôle de l'État.",
+        "incorrect": "Aucun changement pertinent mentionné."
+      }
+    },
+    {
+      "id": 16, "section": "A", "period": "1945-1980", "type": "matching",
+      "operation": "Mettre en relation des faits", "points": 2,
+      "text": "Associez chaque type d'action à la bonne organisation indépendantiste :",
+      "items": [
+        { "key": "item1", "label": "Revendication démocratique de l'indépendance par voie électorale et référendaire" },
+        { "key": "item2", "label": "Pose de bombes, enlèvements politiques et recours à la violence" }
+      ],
+      "categories": ["Parti Québécois (PQ)", "Front de libération du Québec (FLQ)"],
+      "correctMatches": {
+        "item1": "Parti Québécois (PQ)",
+        "item2": "Front de libération du Québec (FLQ)"
+      },
+      "explanation": "Le PQ, fondé par René Lévesque en 1968, prône l'indépendance par la voie démocratique. Le FLQ est un groupe radical qui utilise la violence (Crise d'Octobre 1970)."
+    },
+    {
+      "id": 17, "section": "A", "period": "1945-1980", "type": "short_answer",
+      "operation": "Situer dans l'espace", "points": 2,
+      "text": "Dans quelle grande région du Québec le mégaprojet hydroélectrique de la Baie-James est-il développé dans les années 1970 ?",
+      "fields": [{ "key": "answer", "label": "Région", "lines": 1 }],
+      "expectedAnswer": "Le Nord-du-Québec / la région de la Baie-James (territoire traditionnel des Cris).",
+      "criteria": {
+        "correct": "L'élève nomme le Nord-du-Québec ou la Baie-James.",
+        "partial": "L'élève indique vaguement « le nord » sans préciser.",
+        "incorrect": "Mauvaise région."
+      }
+    },
+    {
+      "id": 18, "section": "A", "period": "1980-aujourd'hui", "type": "short_answer",
+      "operation": "Situer dans le temps", "points": 2,
+      "text": "Durant quelle décennie le territoire du Nunavut est-il officiellement créé au Canada ?",
+      "fields": [{ "key": "answer", "label": "Décennie", "lines": 1 }],
+      "expectedAnswer": "La décennie 1990 (le Nunavut est créé le 1er avril 1999).",
+      "criteria": {
+        "correct": "L'élève indique la décennie 1990 ou l'année 1999.",
+        "partial": "L'élève situe vaguement l'événement « à la fin du 20e siècle ».",
+        "incorrect": "Mauvaise décennie."
+      }
+    },
+    {
+      "id": 19, "section": "A", "period": "1980-aujourd'hui", "type": "multi_part",
+      "operation": "Déterminer des changements et des continuités", "points": 2,
+      "text": "Indiquez s'il y a changement ou continuité concernant le taux de natalité au Québec depuis les années 1960, et justifiez par un fait.",
+      "fields": [
+        { "key": "type", "label": "Changement ou continuité ?", "lines": 1 },
+        { "key": "justification", "label": "Justification (un fait précis)", "lines": 3 }
+      ],
+      "expectedAnswers": {
+        "type": "Changement.",
+        "justification": "Le taux de natalité chute dramatiquement après le baby-boom. Le Québec passe d'un des taux les plus élevés au monde à un taux inférieur au seuil de remplacement des générations, ce qui entraîne le vieillissement de la population."
+      },
+      "criteria": {
+        "correct": "L'élève identifie un changement et le justifie par la chute du taux de natalité / le vieillissement.",
+        "partial": "L'élève identifie le changement mais la justification est vague.",
+        "incorrect": "L'élève parle de continuité ou donne une justification hors sujet."
+      }
+    },
+    {
+      "id": 20, "section": "A", "period": "1980-aujourd'hui", "type": "chronology",
+      "operation": "Situer dans le temps", "points": 2,
+      "text": "Placez les événements suivants en ordre chronologique :",
+      "items": [
+        { "key": "A", "label": "L'Accord de Charlottetown" },
+        { "key": "B", "label": "Le rapatriement de la Constitution canadienne" },
+        { "key": "C", "label": "La Crise d'Oka" }
+      ],
+      "correctOrder": ["B", "C", "A"],
+      "explanation": "Le rapatriement de la Constitution (1982) précède la Crise d'Oka (été 1990), qui précède l'Accord de Charlottetown (1992)."
+    },
+    {
+      "id": 21, "section": "A", "period": "1980-aujourd'hui", "type": "short_answer",
+      "operation": "Déterminer des causes et des conséquences", "points": 2,
+      "text": "La signature de l'Accord de libre-échange nord-américain (ALÉNA) en 1994 ouvre les frontières commerciales entre le Canada, les États-Unis et le Mexique. Indiquez une conséquence de cet accord sur l'économie québécoise.",
+      "fields": [{ "key": "answer", "label": "Conséquence économique", "lines": 3 }],
+      "expectedAnswer": "Augmentation des exportations québécoises vers les États-Unis et intégration accrue dans le marché nord-américain, mais aussi concurrence accrue pour certains secteurs manufacturiers.",
+      "criteria": {
+        "correct": "L'élève mentionne l'augmentation du commerce / l'intégration nord-américaine ou la concurrence accrue.",
+        "partial": "L'élève évoque un effet économique vague sans préciser.",
+        "incorrect": "Réponse hors sujet."
+      }
+    },
+    {
+      "id": 22, "section": "B", "period": "1840-1896", "type": "schema_b",
+      "operation": "Représentation cohérente d'une période", "points": 8,
+      "text": "Décrivez les facteurs qui poussent les colonies britanniques d'Amérique du Nord à s'unir dans les années 1860.",
+      "instruction": "Consultez le dossier documentaire et remplissez le schéma ci-dessous. Attention : certains documents du dossier ne sont pas pertinents pour cette question.",
+      "schema": {
+        "root": {
+          "key": "root", "label": "Objet de la description",
+          "prompt": "Indiquez le type de régime politique adopté pour unir les colonies en 1867."
+        },
+        "branches": [
+          {
+            "central": {
+              "key": "central1", "label": "Élément central",
+              "prompt": "Nommez un facteur économique qui incite les colonies à s'unir."
+            },
+            "children": [
+              { "key": "sub1a", "prompt": "Indiquez une conséquence de ce facteur sur le commerce des colonies." },
+              { "key": "sub1b", "prompt": "Nommez une infrastructure prévue dans le projet d'union pour favoriser le commerce." }
+            ]
+          },
+          {
+            "central": {
+              "key": "central2", "label": "Élément central",
+              "prompt": "Nommez un facteur militaire ou géopolitique qui pousse les colonies à s'unir."
+            },
+            "children": [
+              { "key": "sub2a", "prompt": "Nommez le document qui fixe officiellement les termes de l'union en 1867." },
+              { "key": "sub2b", "prompt": "Indiquez un compromis fait pour protéger les intérêts du Canada-Est (Québec)." }
+            ]
+          }
+        ]
+      },
+      "expectedAnswers": {
+        "root": "Le régime fédéral / la Confédération canadienne.",
+        "central1": "La fin du traité de réciprocité avec les États-Unis (1866) / le besoin de créer un marché commun entre les colonies.",
+        "sub1a": "Les colonies perdent l'accès au marché américain et doivent commercer entre elles / nécessité de trouver de nouveaux débouchés commerciaux.",
+        "sub1b": "Le chemin de fer intercolonial (reliant les Maritimes au Canada-Uni).",
+        "central2": "La menace d'invasion américaine / les raids des Fenians / la guerre de Sécession américaine.",
+        "sub2a": "L'Acte de l'Amérique du Nord britannique (AANB).",
+        "sub2b": "Protection du droit civil français / compétences provinciales en éducation et en culture / garantie de l'usage du français au Parlement."
+      },
+      "scoring": { "root": 1, "central1": 1, "sub1a": 1, "sub1b": 1, "central2": 1, "sub2a": 1, "sub2b": 2 }
+    },
+    {
+      "id": 23, "section": "C", "period": "1945-1980", "type": "development",
+      "operation": "Rigueur de l'interprétation", "points": 8,
+      "text": "Expliquez les actions posées par le gouvernement de Maurice Duplessis concernant le développement économique et le système d'éducation.",
+      "instruction": "Consultez le dossier documentaire. Remplissez le schéma de planification, puis rédigez un texte explicatif.",
+      "columns": [
+        {
+          "key": "economie", "title": "Développement économique",
+          "actionPrompt": "Indiquez une action de Duplessis concernant l'exploitation des ressources naturelles",
+          "explanationPrompt": "Expliquez pourquoi (l'intention derrière cette action)",
+          "expectedAction": "Concession de l'exploitation des ressources naturelles (minerai de fer, forêts, hydroélectricité) aux entreprises étrangères, principalement américaines, à des conditions très avantageuses / politique de laissez-faire.",
+          "expectedExplanation": "Attirer les investissements étrangers et créer des emplois dans les régions-ressources en offrant une main-d'œuvre abondante et peu coûteuse / stimuler l'économie sans intervention étatique directe."
+        },
+        {
+          "key": "education", "title": "Système d'éducation",
+          "actionPrompt": "Indiquez une action de Duplessis concernant l'éducation",
+          "explanationPrompt": "Expliquez pourquoi (l'intention derrière cette action)",
+          "expectedAction": "Maintien du contrôle de l'Église catholique sur le système d'éducation / refus de créer un ministère de l'Éducation.",
+          "expectedExplanation": "Préserver les valeurs traditionnelles canadiennes-françaises (langue, religion, famille) et maintenir l'alliance politique avec le clergé catholique, pilier de son pouvoir et de l'ordre social."
+        }
+      ],
+      "essayPrompt": "À l'aide de vos connaissances et des documents pertinents du dossier documentaire, rédigez un texte explicatif d'environ 150 mots dans lequel vous expliquez les actions de Duplessis en matière de développement économique et d'éducation.",
+      "scoring": { "action1": 2, "explanation1": 2, "action2": 2, "explanation2": 2 },
+      "criteria": {
+        "action_correct": "L'action est nommée correctement et correspond au domaine demandé (2 pts).",
+        "action_partial": "L'action est vaguement identifiée (1 pt).",
+        "action_incorrect": "L'action est absente ou erronée (0 pt).",
+        "explanation_correct": "L'explication appuie l'action par des faits justes et pertinents (2 pts).",
+        "explanation_partial": "L'explication est incomplète (1 pt).",
+        "explanation_incorrect": "L'explication est absente ou erronée (0 pt)."
+      }
+    }
+  ]
+}
